@@ -1,1 +1,2 @@
 Meu primeiro projeto com Git
+Esta linha foi escrita na branch nova-ideia
